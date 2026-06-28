@@ -1,0 +1,35 @@
+{
+  "name": "weather-calc-wp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Cloud API utility chatbot for weather and calculator commands.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "NODE_ENV=local nodemon app.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.614.0",
+    "axios": "^1.7.2",
+    "bunyan": "^1.8.15",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.7.0",
+    "nodemon": "^3.1.4"
+  },
+  "keywords": [
+    "whatsapp",
+    "weather",
+    "express",
+    "aws-secrets-manager"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
